@@ -8,7 +8,7 @@
   </tr>
   <tr>
     <td class="tg-yw4l">PDR1</td>
-        <td class="tg-yw4l"> Spectrum 45 MHZ military focused </td>
+        <td class="tg-yw4l"> Spectrum 45 MHZ military focused, 45 MHZ not available anymore </td>
 <td class="tg-yw4l"> IF TABLE 1 HAS 0 VALUE, THEN TRUE ELSE FALSE </td>
     <td class="tg-yw4l"> Spectrum 45 MHZ military focused </td>
   </tr>
